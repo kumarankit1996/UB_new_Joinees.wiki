@@ -1,5 +1,5 @@
 # Welcome to the NewJoinees wiki!
-
+# Click on the title to go to the documents
 ### [Checklist: Steps after getting an admit](https://github.com/UBGrads/NewJoinees/wiki/Checklist-New-Admit) - in addition to offical [next steps](http://grad.buffalo.edu/apply/enroll/nextsteps.html).   
 ### [Notes from Seniors](https://drive.google.com/open?id=0Bxg7QzpyTI4JR3AwclFRLWZROFU) 
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
@@ -7,7 +7,7 @@
 ### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
 ### [After Visa What to DO](https://drive.google.com/file/d/1aX5HiyhDw8WwEQ9J0uqvKYrkBA1re6wZ/view?usp=sharing)
 ### [Visa Question](https://drive.google.com/file/d/1NJbRp-l8rV56udIU2c2lmHI0EDBKkMHz/view?usp=sharing)
-### [General Question on US jobs, cost and doubts follow this page:](https://www.facebook.com/UttuBinay/)
+### [General Question on US jobs, cost and doubts follow this page](https://www.facebook.com/UttuBinay/)
 ## Quick Links  
   
 
