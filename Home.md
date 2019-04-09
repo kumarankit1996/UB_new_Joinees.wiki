@@ -43,5 +43,4 @@ Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 * [University at Buffalo Community](https://www.facebook.com/groups/groupsatuatbuffalo) (UB Official group -- requires buffalo.edu email id)
 
 
-### Original source of this document:
-* (https://github.com/UBGrads/NewJoinees/wiki)
+### Original source of this document: https://github.com/UBGrads/NewJoinees/wiki
