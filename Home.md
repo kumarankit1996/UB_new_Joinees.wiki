@@ -41,4 +41,3 @@ Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 ### Facebook Groups
 * [Graduate Indian Students Association](https://www.facebook.com/groups/ubgisa)
 * [University at Buffalo Community](https://www.facebook.com/groups/groupsatuatbuffalo) (UB Official group -- requires buffalo.edu email id)
-* [SUNY Buffalo Fall 17 Admit only](https://www.facebook.com/groups/1691151131177419/)
