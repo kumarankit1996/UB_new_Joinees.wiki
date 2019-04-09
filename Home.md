@@ -35,7 +35,7 @@ Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 ### Whatsapp Groups
 * UB SUNY General Group: <https://chat.whatsapp.com/E6LJrEjrymy0tKNNxbfTlL>
 * UB SUNY CS Finalised Group: <https://chat.whatsapp.com/JKsPlsx5rcdAFnf3awb2ng>
-* UB SUNY : <https://chat.whatsapp.com/BVXIOqz1HZPCtu12rt3IDR>
+* UB SUNY Mumbai: <https://chat.whatsapp.com/BVXIOqz1HZPCtu12rt3IDR>
 
 
 ### Facebook Groups
