@@ -5,9 +5,9 @@
 ### [FAQs](https://github.com/UBGrads/NewJoinees/wiki/Frequently-Asked-Questions)
 ### [Housing + Location Guide](https://github.com/UBGrads/NewJoinees/wiki/Location-Guide)
 ### [Immunization Process](https://github.com/UBGrads/NewJoinees/wiki/Immunization)
-###[After Visa What to DO](https://drive.google.com/file/d/1aX5HiyhDw8WwEQ9J0uqvKYrkBA1re6wZ/view?usp=sharing)
-###[Visa Question](https://drive.google.com/file/d/1NJbRp-l8rV56udIU2c2lmHI0EDBKkMHz/view?usp=sharing)
-###[General Question on US jobs, cost and doubts follow him:](https://www.facebook.com/UttuBinay/)
+### [After Visa What to DO](https://drive.google.com/file/d/1aX5HiyhDw8WwEQ9J0uqvKYrkBA1re6wZ/view?usp=sharing)
+### [Visa Question](https://drive.google.com/file/d/1NJbRp-l8rV56udIU2c2lmHI0EDBKkMHz/view?usp=sharing)
+### [General Question on US jobs, cost and doubts follow him:](https://www.facebook.com/UttuBinay/)
 ## Quick Links  
   
 
