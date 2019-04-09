@@ -44,4 +44,4 @@ Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 
 
 ### Original source of this document:
-* [https://github.com/UBGrads/NewJoinees/wiki]
+* (https://github.com/UBGrads/NewJoinees/wiki)
