@@ -32,7 +32,7 @@ Provide Flight Schedule: https://goo.gl/forms/8xVib8grIgKqrQUg1
 Responses to Flight Schedule Form: <http://bit.ly/2sGOEHJ>
 
 ## Communication channels
-### Whatsapp Groups
+### Whatsapp Groups Fall 2019
 * UB SUNY General Group: <https://chat.whatsapp.com/E6LJrEjrymy0tKNNxbfTlL>
 * UB SUNY CS Finalised Group: <https://chat.whatsapp.com/JKsPlsx5rcdAFnf3awb2ng>
 * UB SUNY Mumbai: <https://chat.whatsapp.com/BVXIOqz1HZPCtu12rt3IDR>
